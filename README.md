@@ -18,7 +18,7 @@ A visual inventory for an equipment warehouse. Instead of scrolling a spreadshee
 
 ## Stack
 
-Single-file HTML + Tailwind CSS + vanilla JavaScript, Google Sheets + Apps Script backend, GitHub Pages. Built with AI-assisted development (Claude).
+Single-file HTML + Tailwind CSS + vanilla JavaScript, Google Sheets + Apps Script backend, GitHub Pages.
 
 ## Run
 
